@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barium (Ba - 56) | Khám Phá Nguyên Tố Kim Loại Kiềm Thổ</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        lab: {
+                            950: '#060b14',
+                            900: '#0b1324',
+                            800: '#13203b',
+                            700: '#1e325c',
+                        },
+                        bagreen: {
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                        },
+                        silver: {
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                        },
+                        amberlab: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #060b14;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        /* Nền lưới phòng thí nghiệm */
+        .lab-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(34, 197, 94, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(34, 197, 94, 0.04) 1px, transparent 1px);
+        }
+
+        /* Hiệu ứng phát sáng thẻ nguyên tố Barium xanh lục táo & ánh bạc */
+        .ba-card-glow {
+            box-shadow: 0 0 45px rgba(34, 197, 94, 0.22), inset 0 0 25px rgba(203, 213, 225, 0.1);
+            background: linear-gradient(145deg, rgba(19, 32, 59, 0.9), rgba(6, 11, 20, 0.96));
+        }
+
+        .ba-card-glow:hover {
+            box-shadow: 0 0 65px rgba(74, 222, 128, 0.4), inset 0 0 30px rgba(34, 197, 94, 0.18);
+        }
+
+        /* Thanh trượt tùy chỉnh */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #4ade80;
+            cursor: pointer;
+            margin-top: -7px;
+            box-shadow: 0 0 12px rgba(74, 222, 128, 0.85);
+            border: 2px solid #060b14;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 6px;
+            cursor: pointer;
+            background: #1e325c;
+            border-radius: 999px;
+        }
+
+        /* Quang phổ vạch phát xạ Barium (400 nm - 700 nm) */
+        .ba-spectrum-bar {
+            background: linear-gradient(90deg,
+                #04070d 0%,
+                #04070d 17%,
+                #3b82f6 18.2%, /* 455.4 nm xanh lam */
+                #04070d 19.2%,
+                #04070d 30%,
+                #06b6d4 31.1%, /* 493.4 nm lục lam */
+                #22d3ee 31.5%,
+                #04070d 32.5%,
+                #04070d 40.5%,
+                #10b981 41.4%, /* 524.2 nm xanh lục */
+                #04070d 42.3%,
+                #04070d 50%,
+                #4ade80 51.2%, /* 553.5 nm xanh lục táo đặc trưng */
+                #86efac 51.6%,
+                #04070d 52.8%,
+                #04070d 59%,
+                #eab308 59.8%, /* 577.7 nm vàng */
+                #04070d 60.8%,
+                #04070d 70%,
+                #f97316 71.2%, /* 614.1 nm cam đỏ */
+                #04070d 72.4%,
+                #04070d 82%,
+                #ef4444 83.2%, /* 649.7 nm đỏ */
+                #04070d 84.4%,
+                #04070d 100%
+            );
+        }
+    </style>
+</head>
+<body class="lab-grid antialiased selection:bg-bagreen-400 selection:text-lab-950">
+
+    <!-- Thanh điều hướng cố định -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-lab-950/85 border-b border-lab-700/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-silver-200 via-bagreen-400 to-bagreen-600 flex items-center justify-center text-lab-950 font-extrabold font-mono text-lg shadow-lg shadow-bagreen-500/25">
+                        Ba
+                    </div>
+                    <div>
+                        <span class="font-bold text-white tracking-wide">BARIUM</span>
+                        <span class="text-xs font-mono text-bagreen-400 ml-1.5 px-1.5 py-0.5 rounded bg-bagreen-500/10 border border-bagreen-500/30">Z = 56</span>
+                    </div>
+                </div>
+
+                <!-- Menu điều hướng -->
+                <nav class="hidden md:flex space-x-6 text-sm font-medium text-silver-300">
+                    <a href="#atom-model" class="hover:text-bagreen-400 transition-colors">Nguyên tử 56e⁻</a>
+                    <a href="#properties" class="hover:text-bagreen-400 transition-colors">Thông số & Chuyển pha</a>
+                    <a href="#flame-lab" class="hover:text-bagreen-400 transition-colors">Ngọn lửa & Quang phổ</a>
+                    <a href="#chem-lab" class="hover:text-bagreen-400 transition-colors">Kết tủa BaSO₄</a>
+                    <a href="#applications" class="hover:text-bagreen-400 transition-colors">Ứng dụng & Lịch sử</a>
+                </nav>
+
+                <!-- Nút đến phòng thí nghiệm -->
+                <a href="#flame-lab" class="px-3.5 py-2 rounded-lg bg-bagreen-500/15 hover:bg-bagreen-500/25 text-bagreen-400 border border-bagreen-500/40 text-xs sm:text-sm font-semibold transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-fire-flame-simple"></i>
+                    <span>Thí nghiệm</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO BANNER & THẺ NGUYÊN TỐ BARIUM -->
+    <section class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+        <!-- Hiệu ứng ánh sáng nền -->
+        <div class="absolute top-12 left-1/4 w-96 h-96 bg-bagreen-500/12 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-10 right-1/4 w-96 h-96 bg-amberlab-500/10 rounded-full blur-[130px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Cột nội dung giới thiệu -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-lab-800/90 border border-bagreen-400/30 text-bagreen-300 text-xs font-mono uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-bagreen-400 animate-ping"></span>
+                        Nhóm IIA • Kim loại kiềm thổ • Chu kỳ 6 • Phân lớp s
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        Nguyên tố <span class="text-transparent bg-clip-text bg-gradient-to-r from-silver-200 via-bagreen-300 to-bagreen-500">Barium</span>
+                        <span class="block text-2xl sm:text-3xl font-semibold text-silver-300 mt-2">
+                            Kim loại kiềm thổ nặng ánh bạc & sắc xanh lục táo
+                        </span>
+                    </h1>
+
+                    <p class="text-silver-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Được đặt tên theo tiếng Hy Lạp <em class="text-bagreen-300">"barys"</em> nghĩa là <strong>nặng</strong>, <strong class="text-white">Barium (Bari)</strong> là nguyên tố thứ 56 trong bảng tuần hoàn. Dễ dàng nhường 2 electron lớp ngoài cùng tạo ion <span class="font-mono text-bagreen-400">Ba²⁺</span> bền vững, Barium nổi tiếng với ngọn lửa xanh lục táo rực rỡ trong pháo hoa và hợp chất <span class="font-mono text-amberlab-400">BaSO₄</span> giúp chẩn đoán hình ảnh X-quang y học.
+                    </p>
+
+                    <!-- Các huy hiệu đặc trưng -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 pt-1">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-silver-400/30 text-silver-200 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-cube text-silver-300"></i>
+                            Kim loại kiềm thổ mềm ánh bạc
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-bagreen-400/40 text-bagreen-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-fire text-bagreen-400"></i>
+                            Cháy cho ngọn lửa xanh lục táo rực rỡ
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-amberlab-400/40 text-amberlab-400 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-x-ray text-amberlab-400"></i>
+                            Hấp thụ tia X mạnh (BaSO₄)
+                        </span>
+                    </div>
+
+                    <!-- Nút hành động -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#atom-model" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-bagreen-400 to-bagreen-500 hover:from-bagreen-300 hover:to-bagreen-400 text-lab-950 font-bold shadow-lg shadow-bagreen-500/25 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-atom"></i>
+                            Khám phá nguyên tử 56e⁻
+                        </a>
+                        <a href="#chem-lab" class="px-6 py-3.5 rounded-xl bg-lab-800 hover:bg-lab-700 text-white font-semibold border border-lab-700 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-flask text-bagreen-400"></i>
+                            Thí nghiệm kết tủa BaSO₄
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ô nguyên tố tuần hoàn chi tiết Ba (56) -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-76 sm:w-84 rounded-3xl p-6 border-2 border-bagreen-400/60 ba-card-glow transition-all duration-500 animate-float">
+                        <!-- Hàng trên: Số hiệu & Phân bố lớp vỏ -->
+                        <div class="flex justify-between items-start font-mono">
+                            <div>
+                                <span class="text-4xl font-extrabold text-bagreen-400">56</span>
+                                <span class="block text-xs text-silver-400 mt-1">Nhóm IIA • Chu kỳ 6</span>
+                            </div>
+                            <div class="text-right text-xs text-silver-300 leading-tight bg-lab-950/70 px-2.5 py-1.5 rounded-xl border border-lab-700">
+                                <div>2</div>
+                                <div>8</div>
+                                <div>18</div>
+                                <div>18</div>
+                                <div>8</div>
+                                <div class="text-bagreen-400 font-bold">2</div>
+                            </div>
+                        </div>
+
+                        <!-- Ký hiệu hóa học Ba -->
+                        <div class="my-5 text-center relative">
+                            <div class="absolute inset-0 bg-bagreen-400/15 blur-2xl rounded-full"></div>
+                            <div class="relative text-8xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white via-silver-200 to-bagreen-400 drop-shadow">
+                                Ba
+                            </div>
+                            <div class="mt-2 text-2xl font-bold text-white tracking-wide">Barium <span class="text-base font-normal text-silver-400">(Bari)</span></div>
+                            <div class="text-xs font-mono text-bagreen-400 mt-1">Kim loại kiềm thổ • Phân lớp s</div>
+                        </div>
+
+                        <!-- Nguyên tử khối & Cấu hình electron -->
+                        <div class="pt-4 border-t border-lab-700/80 flex justify-between items-center font-mono text-sm">
+                            <div>
+                                <span class="text-silver-400 text-xs block">Nguyên tử khối</span>
+                                <span class="text-white font-bold text-base">137.327 u</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-silver-400 text-xs block">Cấu hình e⁻</span>
+                                <span class="text-bagreen-300 font-bold">[Xe] 6s²</span>
+                            </div>
+                        </div>
+
+                        <!-- Tóm tắt trạng thái oxy hóa -->
+                        <div class="mt-4 p-3 rounded-xl bg-lab-950/85 border border-lab-700 flex items-center justify-between text-xs font-mono">
+                            <span class="text-silver-400">Số oxy hóa đặc trưng:</span>
+                            <span class="px-2 py-0.5 rounded bg-bagreen-500/20 text-bagreen-300 border border-bagreen-400/40 font-bold">+2 (Ion Ba²⁺)</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. MÔ HÌNH NGUYÊN TỬ BARIUM 2D CANVAS TƯƠNG TÁC -->
+    <section id="atom-model" class="py-16 border-t border-lab-800/80 bg-lab-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-mono uppercase tracking-widest text-bagreen-400">Mô phỏng quỹ đạo nguyên tử 2D</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Cấu Trúc Nguyên Tử Barium (56e⁻)</h2>
+                <p class="text-silver-400 mt-3 text-sm sm:text-base">
+                    Quan sát hạt nhân gồm <strong class="text-amberlab-400">56 proton</strong> và <strong class="text-silver-200">81 neutron</strong> cùng 56 electron chuyển động trên 6 lớp vỏ (<span class="font-mono text-bagreen-300">2, 8, 18, 18, 8, 2</span>). Thử kích hoạt chế độ <strong class="text-bagreen-400">Ion hóa thành Ba²⁺</strong> để xem 2 electron lớp ngoài cùng <span class="font-mono">6s²</span> tách khỏi nguyên tử.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-lab-950/90 border border-lab-700/70 rounded-3xl p-4 sm:p-8 shadow-2xl">
+                
+                <!-- Khung Canvas mô hình nguyên tử -->
+                <div class="lg:col-span-8 relative rounded-2xl bg-lab-900/85 border border-lab-800 overflow-hidden flex items-center justify-center" style="min-height: 440px;">
+                    <canvas id="atomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- Thông tin hạt nhân & trạng thái -->
+                    <div class="absolute top-3 left-3 bg-lab-950/85 backdrop-blur px-3.5 py-2 rounded-xl border border-lab-700 text-xs font-mono space-y-1">
+                        <div class="text-silver-300">Hạt nhân: <span class="text-amberlab-400 font-bold">56p⁺</span> • <span class="text-silver-200 font-bold">81n⁰</span> <span class="text-silver-400">(¹³⁷Ba)</span></div>
+                        <div id="atomStateText" class="text-bagreen-400 font-bold">Trạng thái: Nguyên tử trung hòa Ba (56e⁻)</div>
+                    </div>
+
+                    <!-- Chú thích màu hạt -->
+                    <div class="absolute bottom-3 left-3 bg-lab-950/80 backdrop-blur px-3 py-1.5 rounded-lg border border-lab-800 text-xs font-mono flex flex-wrap gap-3">
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amberlab-400 inline-block"></span>Proton (56)</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-silver-300 inline-block"></span>Neutron (81)</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-bagreen-400 inline-block"></span>Electron 6s²</span>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển tương tác -->
+                <div class="lg:col-span-4 space-y-5">
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800 space-y-4">
+                        <h3 class="font-bold text-white flex items-center gap-2 text-lg">
+                            <i class="fa-solid fa-sliders text-bagreen-400"></i>
+                            Bảng điều khiển nguyên tử
+                        </h3>
+
+                        <!-- Nút Tạm dừng / Tiếp tục & Nhãn lớp vỏ -->
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button id="toggleAtomBtn" class="py-2.5 px-3 rounded-xl bg-silver-200 hover:bg-white text-lab-950 font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-pause" id="toggleAtomIcon"></i>
+                                <span id="toggleAtomText">Tạm dừng</span>
+                            </button>
+                            <button id="toggleLabelsBtn" class="py-2.5 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-silver-200 border border-lab-600 font-semibold text-xs sm:text-sm transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-tag text-bagreen-400"></i>
+                                <span id="toggleLabelsText">Ẩn nhãn K-P</span>
+                            </button>
+                        </div>
+
+                        <!-- Nút chế độ Ion hóa thành Ba2+ -->
+                        <button id="ionizeBtn" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-bagreen-500/20 to-amberlab-500/20 hover:from-bagreen-500/30 hover:to-amberlab-500/30 text-bagreen-300 border border-bagreen-400/50 font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-lg">
+                            <i class="fa-solid fa-bolt text-amberlab-400"></i>
+                            <span id="ionizeBtnText">Ion hóa thành Ba²⁺ (Tách 2e⁻ lớp 6s²)</span>
+                        </button>
+
+                        <!-- Thanh trượt tốc độ quay -->
+                        <div class="pt-1">
+                            <div class="flex justify-between text-xs font-mono mb-2">
+                                <span class="text-silver-400">Tốc độ quỹ đạo</span>
+                                <span id="atomSpeedVal" class="text-bagreen-400 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="atomSpeedSlider" min="0.1" max="3.0" step="0.1" value="1.0" class="w-full">
+                        </div>
+                    </div>
+
+                    <!-- Bảng phân bố 6 lớp vỏ K, L, M, N, O, P -->
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800">
+                        <h4 class="text-xs font-mono uppercase text-silver-400 mb-3">Phân bố Electron trên 6 lớp vỏ</h4>
+                        <div class="grid grid-cols-6 gap-1.5 text-center font-mono text-xs">
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-silver-400">K (1)</div>
+                                <div class="text-white font-bold text-sm mt-0.5">2</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-silver-400">L (2)</div>
+                                <div class="text-white font-bold text-sm mt-0.5">8</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-silver-400">M (3)</div>
+                                <div class="text-white font-bold text-sm mt-0.5">18</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-silver-400">N (4)</div>
+                                <div class="text-white font-bold text-sm mt-0.5">18</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-silver-400">O (5)</div>
+                                <div class="text-white font-bold text-sm mt-0.5">8</div>
+                            </div>
+                            <div id="shellPBox" class="p-2 rounded-lg bg-bagreen-500/20 border border-bagreen-400 transition-all">
+                                <div class="text-bagreen-300">P (6)</div>
+                                <div id="shellPCount" class="text-bagreen-400 font-bold text-sm mt-0.5">2</div>
+                            </div>
+                        </div>
+                        <p class="text-xs text-silver-400 mt-3 leading-relaxed">
+                            <i class="fa-solid fa-circle-info text-bagreen-400 mr-1"></i>
+                            Khi nhường 2 electron hóa trị <strong>6s²</strong>, Barium trở thành ion <strong>Ba²⁺</strong> đạt cấu hình bền vững của khí hiếm Xenon <strong>[Xe]</strong>.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. THÔNG SỐ VẬT LÝ & BUỒNG MÔ PHỎNG TRẠNG THÁI VẬT CHẤT -->
+    <section id="properties" class="py-16 border-t border-lab-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-amberlab-400">Tính chất nhiệt động lực học</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Thông Số Vật Lý & Chuyển Pha Nhiệt Độ</h2>
+                <p class="text-silver-400 mt-3 text-sm sm:text-base">
+                    Barium là kim loại mềm (độ cứng Mohs 1.25), có ánh bạc trắng khi mới cắt nhưng nhanh chóng bị oxy hóa trong không khí. Khám phá sự chuyển đổi cấu trúc hạt từ <strong class="text-silver-200">-200°C đến 2200°C</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+                <!-- Bảng thông số kỹ thuật đầy đủ -->
+                <div class="lg:col-span-6 bg-lab-900/90 border border-lab-700/70 rounded-3xl p-6 shadow-xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-table-list text-bagreen-400"></i>
+                        Bảng Thông Số Vật Lý & Hóa Học Chuẩn
+                    </h3>
+                    <div class="divide-y divide-lab-800 text-sm">
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-silver-400">Khối lượng riêng (ở 20°C)</span>
+                            <span class="font-mono font-bold text-white">3.51 g/cm³</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-silver-400">Nhiệt độ nóng chảy</span>
+                            <span class="font-mono font-bold text-amberlab-400">727 °C (1000 K)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-silver-400">Nhiệt độ sôi</span>
+                            <span class="font-mono font-bold text-bagreen-400">1845 °C (2118 K)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-silver-400">Độ âm điện (Thang Pauling)</span>
+                            <span class="font-mono font-bold text-white">0.89</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-silver-400">Bán kính nguyên tử</span>
+                            <span class="font-mono font-bold text-white">222 pm</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-silver-400">Trạng thái oxy hóa phổ biến</span>
+                            <span class="font-mono font-bold text-bagreen-300">+2</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-silver-400">Độ cứng thang Mohs</span>
+                            <span class="font-mono font-bold text-silver-200">1.25 (Mềm, cắt được bằng dao)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-silver-400">Cấu trúc mạng tinh thể</span>
+                            <span class="font-mono font-bold text-silver-200">Lập phương tâm khối (BCC)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Buồng mô phỏng trạng thái vật chất theo nhiệt độ -->
+                <div class="lg:col-span-6 bg-lab-900/90 border border-lab-700/70 rounded-3xl p-6 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+                            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-temperature-three-quarters text-amberlab-400"></i>
+                                Buồng Mô Phỏng Trạng Thái Vật Chất
+                            </h3>
+                            <span id="phaseBadge" class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-silver-300/15 text-silver-200 border border-silver-300/40">
+                                THỂ RẮN (TINH THỂ BCC ÁNH BẠC)
+                            </span>
+                        </div>
+
+                        <!-- Canvas hạt phân tử -->
+                        <div class="relative rounded-2xl bg-lab-950 border border-lab-800 overflow-hidden mb-5" style="height: 260px;">
+                            <canvas id="phaseCanvas" class="w-full h-full block"></canvas>
+                            <div id="phaseDescOverlay" class="absolute bottom-3 left-3 right-3 bg-lab-900/90 backdrop-blur px-3 py-2 rounded-xl border border-lab-700 text-xs text-silver-300">
+                                Ở 25°C, các nguyên tử Barium liên kết kim loại trong mạng tinh thể lập phương tâm khối (BCC) ánh bạc.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Thanh trượt nhiệt độ (-200°C đến 2200°C) -->
+                    <div class="space-y-4 bg-lab-950/75 p-4 rounded-2xl border border-lab-800">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-silver-400 uppercase">Nhiệt độ buồng mẫu (-200°C → 2200°C)</span>
+                            <div class="font-mono text-xl font-extrabold text-bagreen-400">
+                                <span id="tempDisplay">25</span> °C <span class="text-xs text-silver-400 font-normal">(<span id="kelvinDisplay">298</span> K)</span>
+                            </div>
+                        </div>
+
+                        <input type="range" id="tempSlider" min="-200" max="2200" step="5" value="25" class="w-full">
+
+                        <!-- Các nút chọn nhanh -->
+                        <div class="grid grid-cols-3 gap-2 pt-1">
+                            <button onclick="setTemp(25)" class="py-2 px-2 rounded-lg bg-lab-800 hover:bg-lab-700 text-xs font-mono text-silver-200 border border-lab-700 transition">
+                                25°C (Nhiệt độ phòng)
+                            </button>
+                            <button onclick="setTemp(727)" class="py-2 px-2 rounded-lg bg-amberlab-500/15 hover:bg-amberlab-500/25 text-xs font-mono text-amberlab-400 border border-amberlab-500/35 transition">
+                                727°C (Nóng chảy)
+                            </button>
+                            <button onclick="setTemp(1845)" class="py-2 px-2 rounded-lg bg-bagreen-500/15 hover:bg-bagreen-500/25 text-xs font-mono text-bagreen-300 border border-bagreen-500/35 transition">
+                                1845°C (Điểm sôi)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PHÒNG THÍ NGHIỆM 1: THỬ MÀU NGỌN LỬA & QUANG PHỔ VẠCH PHÁT XẠ -->
+    <section id="flame-lab" class="py-16 border-t border-lab-800/80 bg-lab-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-mono uppercase tracking-widest text-bagreen-400">Phân tích quang phổ học</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Thử Màu Ngọn Lửa & Quang Phổ Phát Xạ Barium</h2>
+                <p class="text-silver-400 mt-3 text-sm sm:text-base">
+                    Khi đưa muối Barium (như <span class="font-mono text-silver-200">BaCl₂</span> hoặc <span class="font-mono text-silver-200">Ba(NO₃)₂</span>) vào ngọn lửa đèn Bunsen, các electron bị kích thích nhiệt nhảy lên mức năng lượng cao và giải phóng photon tạo nên ngọn lửa <strong class="text-bagreen-400">xanh lục táo (Apple Green)</strong> đặc trưng.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-lab-950 border border-lab-700/80 rounded-3xl p-4 sm:p-8 shadow-2xl">
+                
+                <!-- Canvas Đèn Bunsen & Ngọn lửa xanh lục táo -->
+                <div class="lg:col-span-6 relative rounded-2xl bg-lab-900 border border-lab-800 overflow-hidden" style="height: 360px;">
+                    <canvas id="flameCanvas" class="w-full h-full block"></canvas>
+
+                    <div class="absolute top-3 left-3 bg-lab-950/85 backdrop-blur px-3 py-1.5 rounded-lg border border-lab-700 text-xs font-mono">
+                        Trạng thái đốt: <span id="flameStatusLabel" class="text-bagreen-400 font-bold">Đang đốt mẫu BaCl₂ (Xanh lục táo)</span>
+                    </div>
+
+                    <!-- Nút điều khiển đốt mẫu -->
+                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-3 w-full justify-center px-4">
+                        <button id="toggleFlameSampleBtn" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-bagreen-400 to-bagreen-500 hover:from-bagreen-300 hover:to-bagreen-400 text-lab-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-bagreen-500/25 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-fire-flame-curved"></i>
+                            <span id="flameBtnText">Rút que thử muối Ba²⁺</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dải quang phổ vạch phát xạ trực quan -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="p-6 rounded-2xl bg-lab-900 border border-lab-800 space-y-4">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-barcode text-bagreen-400"></i>
+                                Quang Phổ Vạch Phát Xạ Của Barium (400 - 700 nm)
+                            </h3>
+                            <span class="text-xs font-mono text-bagreen-400">Ba I & Ba II</span>
+                        </div>
+
+                        <!-- Thanh quang phổ -->
+                        <div class="space-y-2">
+                            <div class="relative h-20 w-full rounded-xl ba-spectrum-bar border border-lab-700 shadow-inner overflow-hidden">
+                                <!-- Nhấn mạnh vạch 553.5 nm -->
+                                <div class="absolute top-0 bottom-0 left-[51.4%] w-1 bg-bagreen-300 shadow-[0_0_15px_#4ade80]"></div>
+                                <!-- Nhấn mạnh vạch 493.4 nm -->
+                                <div class="absolute top-0 bottom-0 left-[31.3%] w-0.5 bg-cyan-300 shadow-[0_0_12px_#22d3ee]"></div>
+                            </div>
+                            <div class="flex justify-between text-xs font-mono text-silver-400 px-1">
+                                <span>400 nm (Tím)</span>
+                                <span class="text-bagreen-400 font-bold">553.5 nm (Xanh lục táo)</span>
+                                <span>700 nm (Đỏ)</span>
+                            </div>
+                        </div>
+
+                        <!-- Các bước sóng đặc trưng -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono pt-1">
+                            <div class="p-3 rounded-xl bg-bagreen-500/10 border border-bagreen-400/35">
+                                <div class="text-bagreen-300 font-bold">553.5 nm</div>
+                                <div class="text-silver-400 mt-1">Vạch xanh lục táo mạnh nhất quyết định màu ngọn lửa.</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-cyan-500/10 border border-cyan-400/30">
+                                <div class="text-cyan-300 font-bold">493.4 nm</div>
+                                <div class="text-silver-400 mt-1">Vạch phát xạ ion Ba⁺ vùng xanh lục lam sáng.</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-emerald-500/10 border border-emerald-400/30">
+                                <div class="text-emerald-300 font-bold">524.2 nm</div>
+                                <div class="text-silver-400 mt-1">Vạch xanh lục trung tâm tăng độ rực cho phổ phát xạ.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-lab-900/70 border border-lab-800 text-xs sm:text-sm text-silver-300 leading-relaxed">
+                        <strong class="text-amberlab-400"><i class="fa-solid fa-lightbulb mr-1"></i>Ứng dụng pháo hoa:</strong> Trong chế tạo pháo hoa màu xanh lục, người ta trộn <strong>Barium Nitrate Ba(NO₃)₂</strong> với chất cho clo để tạo phân tử <strong>BaCl</strong> kích thích ở nhiệt độ cao, phát ra ánh sáng xanh lục rực rỡ trên bầu trời đêm.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PHÒNG THÍ NGHIỆM 2: KẾT TỦA TRẮNG BaSO4 & PHẢN ỨNG VỚI NƯỚC -->
+    <section id="chem-lab" class="py-16 border-t border-lab-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-mono uppercase tracking-widest text-amberlab-400">Hóa học dung dịch & An toàn sinh học</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Phản Ứng Kết Tủa BaSO₄ & Tác Dụng Với Nước</h2>
+                <p class="text-silver-400 mt-3 text-sm sm:text-base">
+                    Thực hiện trực tiếp hai phản ứng kinh điển của Barium: nhận biết ion <span class="font-mono text-bagreen-400">Ba²⁺</span> bằng kết tủa trắng <span class="font-mono text-white">BaSO₄</span> bền vững và phản ứng của kim loại Barium với nước giải phóng khí Hydro.
+                </p>
+            </div>
+
+            <div class="bg-lab-950 border border-lab-700/80 rounded-3xl p-4 sm:p-8 shadow-2xl space-y-6">
+                
+                <!-- Bộ chọn chế độ thí nghiệm -->
+                <div class="flex flex-wrap justify-center gap-3">
+                    <button id="modePrecipBtn" onclick="switchChemMode('PRECIP')" class="px-5 py-2.5 rounded-xl bg-bagreen-500 text-lab-950 font-bold text-xs sm:text-sm transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-vial"></i>
+                        1. Kết tủa trắng BaSO₄ (Ba²⁺ + SO₄²⁻)
+                    </button>
+                    <button id="modeWaterBtn" onclick="switchChemMode('WATER')" class="px-5 py-2.5 rounded-xl bg-lab-800 hover:bg-lab-700 text-silver-200 border border-lab-700 font-bold text-xs sm:text-sm transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-droplet text-amberlab-400"></i>
+                        2. Kim loại Ba tác dụng với Nước (H₂O)
+                    </button>
+                </div>
+
+                <!-- Phương trình hóa học & ion thu gọn -->
+                <div class="p-4 rounded-2xl bg-lab-900 border border-lab-800 text-center space-y-1.5">
+                    <div id="chemEqTitle" class="text-xs font-mono text-silver-400 uppercase">PHƯƠNG TRÌNH ION THU GỌN NHẬN BIẾT ION BARIUM / SUNFAT</div>
+                    <div id="chemEqFormula" class="font-mono text-lg sm:text-2xl font-bold text-white tracking-wide">
+                        <span class="text-bagreen-400">Ba²⁺</span><span class="text-xs text-silver-400">(dd)</span> + 
+                        <span class="text-amberlab-400">SO₄²⁻</span><span class="text-xs text-silver-400">(dd)</span> 
+                        <span class="text-silver-300 mx-2">⟶</span> 
+                        <span class="text-white underline decoration-bagreen-400">BaSO₄↓</span><span class="text-xs text-silver-400">(kết tủa trắng mịn)</span>
+                    </div>
+                </div>
+
+                <!-- Canvas Ống nghiệm phản ứng -->
+                <div class="relative rounded-2xl overflow-hidden border border-lab-800 bg-lab-900" style="height: 360px;">
+                    <canvas id="chemCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- Trạng thái phản ứng -->
+                    <div class="absolute top-3 left-3 bg-lab-950/85 backdrop-blur px-3.5 py-2 rounded-xl border border-lab-700 text-xs font-mono space-y-1">
+                        <div>Hiện tượng: <span id="chemStatusText" class="text-bagreen-400 font-bold">Ống nghiệm chứa dung dịch BaCl₂ trong suốt</span></div>
+                        <div>Môi trường: <span id="chemEnvText" class="text-silver-300 font-bold">pH = 7.0 (Trung tính)</span></div>
+                    </div>
+
+                    <!-- Nút thực hiện phản ứng -->
+                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-wrap justify-center gap-3 w-full px-4">
+                        <button id="runChemActionBtn" class="px-6 py-3 rounded-xl bg-gradient-to-r from-bagreen-400 to-bagreen-500 hover:from-bagreen-300 hover:to-bagreen-400 text-lab-950 font-extrabold text-sm shadow-lg shadow-bagreen-500/25 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-eye-dropper"></i>
+                            <span id="runChemActionLabel">Nhỏ dung dịch H₂SO₄ / Na₂SO₄</span>
+                        </button>
+                        <button id="resetChemBtn" class="px-4 py-3 rounded-xl bg-lab-800/90 hover:bg-lab-700 text-silver-200 border border-lab-600 font-semibold text-sm transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-rotate-right"></i>
+                            Làm mới ống nghiệm
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Giải thích độc tính sinh học của Ba2+ tan vs BaSO4 không tan -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                    <div class="p-4 rounded-2xl bg-red-950/25 border border-red-500/30 space-y-1.5">
+                        <div class="font-bold text-red-400 flex items-center gap-2">
+                            <i class="fa-solid fa-skull-crossbones"></i>
+                            Cảnh báo độc tính của ion Ba²⁺ hòa tan
+                        </div>
+                        <p class="text-silver-300 leading-relaxed">
+                            Tất cả hợp chất Barium tan trong nước hoặc axit dạ dày (như <strong>BaCl₂</strong>, <strong>BaCO₃</strong>) đều <strong>rất độc</strong>. Ion tự do <span class="font-mono text-red-300">Ba²⁺</span> chặn kênh ion Kali (K⁺) trên màng tế bào, gây rối loạn nhịp tim và liệt cơ nghiêm trọng.
+                        </p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-bagreen-950/25 border border-bagreen-500/35 space-y-1.5">
+                        <div class="font-bold text-bagreen-400 flex items-center gap-2">
+                            <i class="fa-solid fa-shield-heart"></i>
+                            Vì sao Barium Sulfate (BaSO₄) lại hoàn toàn an toàn?
+                        </div>
+                        <p class="text-silver-300 leading-relaxed">
+                            <strong>BaSO₄</strong> có tích số tan cực nhỏ (<span class="font-mono text-bagreen-300">Ksp ≈ 1.1 × 10⁻¹⁰</span>), không tan trong nước lẫn axit mạnh HCl trong dạ dày. Do đó nó đi qua hệ tiêu hóa nguyên vẹn mà không giải phóng ion <span class="font-mono">Ba²⁺</span> vào máu.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ỨNG DỤNG THỰC TIỄN & DÒNG THỜI GIAN LỊCH SỬ -->
+    <section id="applications" class="py-16 border-t border-lab-800/80 bg-lab-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            
+            <!-- Phần 6A: Các thẻ ứng dụng thực tiễn -->
+            <div>
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="text-xs font-mono uppercase tracking-widest text-bagreen-400">Từ bệnh viện đến công nghiệp nặng</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Ứng Dụng Thực Tiễn Của Barium</h2>
+                    <p class="text-silver-400 mt-3 text-sm sm:text-base">
+                        Nhờ khối lượng nguyên tử lớn giúp cản tia X hiệu quả và khả năng tạo hợp chất bền nhiệt, Barium đóng vai trò thiết yếu trong nhiều lĩnh vực.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- 1. Chẩn đoán X-quang tiêu hóa -->
+                    <div class="p-6 rounded-3xl bg-lab-950 border border-lab-800 hover:border-bagreen-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-bagreen-500/15 border border-bagreen-400/35 flex items-center justify-center text-bagreen-400 text-xl">
+                            <i class="fa-solid fa-x-ray"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Chẩn Đoán X-Quang Tiêu Hóa</h3>
+                        <p class="text-silver-400 text-sm leading-relaxed">
+                            Hỗn dịch <strong>"Bữa ăn Barium" (Barium meal)</strong> chứa <span class="font-mono text-bagreen-300">BaSO₄</span> tinh khiết phủ lên thành thực quản, dạ dày và ruột. Hạt nhân nặng Z=56 hấp thụ mạnh tia X, giúp hiện rõ hình ảnh ống tiêu hóa trên phim chụp.
+                        </p>
+                    </div>
+
+                    <!-- 2. Pháo hoa màu xanh lục -->
+                    <div class="p-6 rounded-3xl bg-lab-950 border border-lab-800 hover:border-bagreen-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-400/35 flex items-center justify-center text-emerald-400 text-xl">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Pháo Hoa Màu Xanh Lục</h3>
+                        <p class="text-silver-400 text-sm leading-relaxed">
+                            Các muối <strong>Ba(NO₃)₂</strong> và <strong>BaCl₂</strong> là thành phần không thể thiếu để tạo ra hiệu ứng ánh sáng xanh lục rực rỡ và pháo sáng tín hiệu trong các lễ hội pháo hoa quốc tế.
+                        </p>
+                    </div>
+
+                    <!-- 3. Khoan dầu khí -->
+                    <div class="p-6 rounded-3xl bg-lab-950 border border-lab-800 hover:border-amberlab-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-amberlab-500/15 border border-amberlab-400/35 flex items-center justify-center text-amberlab-400 text-xl">
+                            <i class="fa-solid fa-oil-well"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Dung Dịch Khoan Dầu Khí</h3>
+                        <p class="text-silver-400 text-sm leading-relaxed">
+                            Hơn 80% sản lượng quặng <strong>Barite (BaSO₄ tự nhiên)</strong> được nghiền mịn làm phụ gia tăng tỷ trọng cho dung dịch khoan dầu khí, giúp kiểm soát áp suất cao và ngăn ngừa phun trào giếng khoan.
+                        </p>
+                    </div>
+
+                    <!-- 4. Chất hấp thụ khí chân không (Getter) -->
+                    <div class="p-6 rounded-3xl bg-lab-950 border border-lab-800 hover:border-silver-300/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-silver-300/15 border border-silver-300/35 flex items-center justify-center text-silver-200 text-xl">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Chất Hấp Thụ Khí Chân Không</h3>
+                        <p class="text-silver-400 text-sm leading-relaxed">
+                            Nhờ ái lực hóa học cực mạnh với O₂, N₂ và H₂O, Barium kim loại được dùng làm <strong>"Getter"</strong> tráng bên trong ống chân không để hút sạch các phân tử khí sót lại, duy trì độ chân không siêu cao.
+                        </p>
+                    </div>
+
+                    <!-- 5. Thủy tinh quang học & Gốm điện tử BaTiO3 -->
+                    <div class="p-6 rounded-3xl bg-lab-950 border border-lab-800 hover:border-cyan-400/50 transition-all space-y-3 md:col-span-2 lg:col-span-2">
+                        <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 border border-cyan-400/35 flex items-center justify-center text-cyan-400 text-xl">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Thủy Tinh Quang Học & Gốm Áp Điện BaTiO₃</h3>
+                        <p class="text-silver-400 text-sm leading-relaxed">
+                            <strong>Barium Oxide (BaO)</strong> làm tăng chiết suất và độ tán sắc của thấu kính quang học mà không làm tăng khối lượng như chì. Đặc biệt, <strong>Barium Titanate (BaTiO₃)</strong> là vật liệu gốm sắt điện và áp điện hàng đầu để chế tạo tụ điện gốm đa lớp (MLCC) trong mọi thiết bị điện tử hiện đại.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phần 6B: Dòng thời gian lịch sử khám phá -->
+            <div class="bg-lab-950 border border-lab-700/80 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <div class="mb-8">
+                    <span class="text-xs font-mono uppercase tracking-widest text-amberlab-400">Hành trình khoa học</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Dòng Thời Gian Lịch Sử Khám Phá Barium</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+                    <!-- Mốc 1: Thế kỷ 17 -->
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800 relative space-y-2.5">
+                        <div class="inline-block px-3 py-1 rounded-full bg-amberlab-500/15 border border-amberlab-400/40 text-amberlab-400 font-mono text-xs font-bold">
+                            Năm 1602 • Ý
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Đá Phát Quang Bologna</h3>
+                        <p class="text-silver-400 text-xs sm:text-sm leading-relaxed">
+                            Nhà giả kim <strong>Vincenzo Casciarolo</strong> phát hiện những viên sỏi nặng (khoáng vật Barite) gần núi Paderno khi nung với than sẽ phát ánh sáng lân quang rực rỡ trong bóng tối, gọi là <em>"Lapis Solaris"</em> (Đá Mặt Trời).
+                        </p>
+                    </div>
+
+                    <!-- Mốc 2: Năm 1774 -->
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800 relative space-y-2.5">
+                        <div class="inline-block px-3 py-1 rounded-full bg-silver-300/15 border border-silver-300/40 text-silver-200 font-mono text-xs font-bold">
+                            Năm 1774 • Thụy Điển
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Phát Hiện Oxit Mới</h3>
+                        <p class="text-silver-400 text-xs sm:text-sm leading-relaxed">
+                            Nhà hóa học <strong>Carl Wilhelm Scheele</strong> chứng minh khoáng vật Barite chứa một loại đất kiềm mới (Barium Oxide - BaO) hoàn toàn khác biệt với canxi trong đá vôi.
+                        </p>
+                    </div>
+
+                    <!-- Mốc 3: Năm 1808 -->
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-bagreen-500/40 relative space-y-2.5">
+                        <div class="inline-block px-3 py-1 rounded-full bg-bagreen-500/20 border border-bagreen-400/50 text-bagreen-300 font-mono text-xs font-bold">
+                            Năm 1808 • Anh Quốc
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Cô Lập Kim Loại Barium</h3>
+                        <p class="text-silver-400 text-xs sm:text-sm leading-relaxed">
+                            <strong>Sir Humphry Davy</strong> lần đầu tiên cô lập thành công kim loại Barium tinh khiết bằng phương pháp điện phân muối Barium nóng chảy với catốt thủy ngân tại Viện Hoàng gia Luân Đôn.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-lab-800 py-8 bg-lab-950 text-center text-xs text-silver-400">
+        <div class="max-w-7xl mx-auto px-4 space-y-1.5">
+            <div class="font-mono text-silver-300">
+                NGUYÊN TỐ HÓA HỌC BARIUM (Ba • Z = 56) — TÀI LIỆU KHOA HỌC TƯƠNG TÁC
+            </div>
+            <p>Tích hợp mô hình nguyên tử Bohr 56e⁻, chuyển pha nhiệt động lực học và phòng thí nghiệm quang phổ hóa học.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT TÍCH HỢP TOÀN BỘ MÔ HÌNH TƯƠNG TÁC -->
+    <script>
+        /* =========================================================================
+           1. MÔ HÌNH NGUYÊN TỬ BARIUM 2D CANVAS (56 ELECTRONS - 6 LỚP VỎ - ION HÓA Ba2+)
+           ========================================================================= */
+        const atomCanvas = document.getElementById('atomCanvas');
+        const atomCtx = atomCanvas.getContext('2d');
+
+        let atomRunning = true;
+        let atomSpeed = 1.0;
+        let showShellLabels = true;
+        let isIonized = false; // false: Ba (56e-), true: Ba2+ (54e-)
+        let ionAnimProgress = 0; // 0 -> 1 khi 2e lớp 6s2 bay ra ngoài
+        let atomAngleOffset = 0;
+
+        // 6 lớp vỏ của Barium: K(2), L(8), M(18), N(18), O(8), P(2)
+        const shells = [
+            { name: 'K', count: 2,  speed: 0.028, color: '#cbd5e1' },
+            { name: 'L', count: 8,  speed: -0.021, color: '#94a3b8' },
+            { name: 'M', count: 18, speed: 0.016, color: '#38bdf8' },
+            { name: 'N', count: 18, speed: -0.012, color: '#0ea5e9' },
+            { name: 'O', count: 8,  speed: 0.010, color: '#86efac' },
+            { name: 'P', count: 2,  speed: 0.015, color: '#4ade80', isValence: true }
+        ];
+
+        // Tạo các hạt Proton (56) và Neutron (81) đại diện trong hạt nhân
+        const nucleons = [];
+        for (let i = 0; i < 42; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const dist = Math.random() * 14;
+            nucleons.push({
+                dx: Math.cos(angle) * dist,
+                dy: Math.sin(angle) * dist,
+                isProton: i % 2 === 0,
+                phase: Math.random() * Math.PI * 2
+            });
+        }
+
+        function resizeAtomCanvas() {
+            const rect = atomCanvas.parentElement.getBoundingClientRect();
+            atomCanvas.width = rect.width;
+            atomCanvas.height = rect.height;
+        }
+
+        function drawAtom() {
+            const w = atomCanvas.width;
+            const h = atomCanvas.height;
+            const cx = w / 2;
+            const cy = h / 2;
+            const maxRadius = Math.min(w, h) * 0.43;
+            const baseStep = maxRadius / shells.length;
+
+            atomCtx.clearRect(0, 0, w, h);
+
+            // Chuyển tiếp mượt mà khi bật/tắt chế độ ion hóa Ba2+
+            if (isIonized && ionAnimProgress < 1) {
+                ionAnimProgress = Math.min(1, ionAnimProgress + 0.025);
+            } else if (!isIonized && ionAnimProgress > 0) {
+                ionAnimProgress = Math.max(0, ionAnimProgress - 0.035);
+            }
+
+            // Vẽ hào quang hạt nhân
+            const nucGrad = atomCtx.createRadialGradient(cx, cy, 2, cx, cy, 38);
+            nucGrad.addColorStop(0, 'rgba(251, 191, 36, 0.5)');
+            nucGrad.addColorStop(0.6, 'rgba(74, 222, 128, 0.2)');
+            nucGrad.addColorStop(1, 'rgba(6, 11, 20, 0)');
+            atomCtx.fillStyle = nucGrad;
+            atomCtx.beginPath();
+            atomCtx.arc(cx, cy, 38, 0, Math.PI * 2);
+            atomCtx.fill();
+
+            // Vẽ các hạt proton & neutron rung nhẹ trong hạt nhân
+            const timeSec = performance.now() * 0.005;
+            nucleons.forEach(n => {
+                const vibX = Math.cos(timeSec + n.phase) * 1.1;
+                const vibY = Math.sin(timeSec * 1.2 + n.phase) * 1.1;
+                atomCtx.fillStyle = n.isProton ? '#fbbf24' : '#cbd5e1';
+                atomCtx.beginPath();
+                atomCtx.arc(cx + n.dx + vibX, cy + n.dy + vibY, 3.6, 0, Math.PI * 2);
+                atomCtx.fill();
+            });
+
+            // Vẽ 6 quỹ đạo đồng tâm và các electron
+            shells.forEach((shell, sIdx) => {
+                const r = baseStep * (sIdx + 1.15);
+
+                // Đường quỹ đạo
+                atomCtx.beginPath();
+                atomCtx.arc(cx, cy, r, 0, Math.PI * 2);
+                if (shell.isValence) {
+                    atomCtx.strokeStyle = isIonized ? 'rgba(74, 222, 128, 0.15)' : 'rgba(74, 222, 128, 0.55)';
+                    atomCtx.lineWidth = 1.6;
+                    atomCtx.setLineDash([5, 5]);
+                } else {
+                    atomCtx.strokeStyle = 'rgba(148, 163, 184, 0.2)';
+                    atomCtx.lineWidth = 1;
+                    atomCtx.setLineDash([]);
+                }
+                atomCtx.stroke();
+                atomCtx.setLineDash([]);
+
+                // Hiển thị nhãn lớp vỏ (K, L, M, N, O, P)
+                if (showShellLabels) {
+                    atomCtx.fillStyle = shell.isValence ? '#4ade80' : '#94a3b8';
+                    atomCtx.font = 'bold 11px JetBrains Mono';
+                    atomCtx.textAlign = 'center';
+                    atomCtx.fillText(shell.name, cx, cy - r - 4);
+                }
+
+                // Vẽ từng electron trên lớp vỏ
+                for (let i = 0; i < shell.count; i++) {
+                    const angle = (i / shell.count) * Math.PI * 2 + atomAngleOffset * shell.speed * 40;
+                    
+                    // Nếu là 2 electron hóa trị 6s2 và đang ion hóa -> bay tách ra khỏi nguyên tử
+                    const extraDist = shell.isValence ? ionAnimProgress * 110 : 0;
+                    const alphaVal = shell.isValence ? Math.max(0.15, 1 - ionAnimProgress * 0.85) : 1;
+
+                    const ex = cx + Math.cos(angle) * (r + extraDist);
+                    const ey = cy + Math.sin(angle) * (r + extraDist);
+
+                    atomCtx.globalAlpha = alphaVal;
+
+                    if (shell.isValence) {
+                        // Phát sáng xanh lục táo cho 2e hóa trị 6s2
+                        const glow = atomCtx.createRadialGradient(ex, ey, 1, ex, ey, 15);
+                        glow.addColorStop(0, 'rgba(74, 222, 128, 0.95)');
+                        glow.addColorStop(1, 'rgba(74, 222, 128, 0)');
+                        atomCtx.fillStyle = glow;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 15, 0, Math.PI * 2);
+                        atomCtx.fill();
+
+                        atomCtx.fillStyle = '#dcfce7';
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 5.2, 0, Math.PI * 2);
+                        atomCtx.fill();
+
+                        atomCtx.fillStyle = '#4ade80';
+                        atomCtx.font = 'bold 10px JetBrains Mono';
+                        atomCtx.fillText(isIonized ? '-e⁻' : '6s²', ex + 15, ey - 8);
+                    } else {
+                        atomCtx.fillStyle = shell.color;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 3, 0, Math.PI * 2);
+                        atomCtx.fill();
+                    }
+
+                    atomCtx.globalAlpha = 1;
+                }
+            });
+
+            if (atomRunning) {
+                atomAngleOffset += 0.015 * atomSpeed;
+            }
+            requestAnimationFrame(drawAtom);
+        }
+
+        // Sự kiện điều khiển mô hình nguyên tử
+        document.getElementById('toggleAtomBtn').addEventListener('click', () => {
+            atomRunning = !atomRunning;
+            document.getElementById('toggleAtomText').textContent = atomRunning ? 'Tạm dừng' : 'Tiếp tục';
+            document.getElementById('toggleAtomIcon').className = atomRunning ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+        });
+
+        document.getElementById('toggleLabelsBtn').addEventListener('click', () => {
+            showShellLabels = !showShellLabels;
+            document.getElementById('toggleLabelsText').textContent = showShellLabels ? 'Ẩn nhãn K-P' : 'Hiện nhãn K-P';
+        });
+
+        document.getElementById('ionizeBtn').addEventListener('click', () => {
+            isIonized = !isIonized;
+            const stateText = document.getElementById('atomStateText');
+            const btnText = document.getElementById('ionizeBtnText');
+            const shellPCount = document.getElementById('shellPCount');
+            const shellPBox = document.getElementById('shellPBox');
+
+            if (isIonized) {
+                stateText.textContent = 'Trạng thái: Ion Barium Ba²⁺ (54e⁻ • Cấu hình [Xe])';
+                stateText.className = 'text-amberlab-400 font-bold';
+                btnText.textContent = 'Khôi phục nguyên tử trung hòa Ba (56e⁻)';
+                shellPCount.textContent = '0';
+                shellPBox.className = 'p-2 rounded-lg bg-lab-800/50 border border-lab-700 opacity-50 transition-all';
+            } else {
+                stateText.textContent = 'Trạng thái: Nguyên tử trung hòa Ba (56e⁻)';
+                stateText.className = 'text-bagreen-400 font-bold';
+                btnText.textContent = 'Ion hóa thành Ba²⁺ (Tách 2e⁻ lớp 6s²)';
+                shellPCount.textContent = '2';
+                shellPBox.className = 'p-2 rounded-lg bg-bagreen-500/20 border border-bagreen-400 transition-all';
+            }
+        });
+
+        document.getElementById('atomSpeedSlider').addEventListener('input', (e) => {
+            atomSpeed = parseFloat(e.target.value);
+            document.getElementById('atomSpeedVal').textContent = atomSpeed.toFixed(1) + 'x';
+        });
+
+
+        /* =========================================================================
+           2. BUỒNG MÔ PHỎNG TRẠNG THÁI VẬT CHẤT THEO NHIỆT ĐỘ (-200°C -> 2200°C)
+           ========================================================================= */
+        const phaseCanvas = document.getElementById('phaseCanvas');
+        const phaseCtx = phaseCanvas.getContext('2d');
+        const tempSlider = document.getElementById('tempSlider');
+        let currentTemp = 25;
+        let phaseParticles = [];
+
+        function initPhaseParticles() {
+            const rect = phaseCanvas.parentElement.getBoundingClientRect();
+            phaseCanvas.width = rect.width;
+            phaseCanvas.height = rect.height;
+
+            phaseParticles = [];
+            const cols = 10;
+            const rows = 5;
+            const spacingX = 28;
+            const spacingY = 26;
+            const startX = (phaseCanvas.width - (cols - 1) * spacingX) / 2;
+            const startY = phaseCanvas.height - 140;
+
+            for (let r = 0; r < rows; r++) {
+                for (let c = 0; c < cols; c++) {
+                    const homeX = startX + c * spacingX;
+                    const homeY = startY + r * spacingY;
+                    phaseParticles.push({
+                        homeX, homeY,
+                        x: homeX, y: homeY,
+                        vx: (Math.random() - 0.5) * 2.2,
+                        vy: (Math.random() - 0.5) * 2.2
+                    });
+                }
+            }
+        }
+
+        function setTemp(val) {
+            tempSlider.value = val;
+            updateTempUI(val);
+        }
+
+        function updateTempUI(temp) {
+            currentTemp = parseInt(temp);
+            document.getElementById('tempDisplay').textContent = currentTemp;
+            document.getElementById('kelvinDisplay').textContent = Math.round(currentTemp + 273.15);
+
+            const badge = document.getElementById('phaseBadge');
+            const desc = document.getElementById('phaseDescOverlay');
+
+            if (currentTemp < 727) {
+                badge.textContent = 'THỂ RẮN (TINH THỂ BCC ÁNH BẠC)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-silver-300/15 text-silver-200 border border-silver-300/40';
+                desc.textContent = `Ở ${currentTemp}°C (< 727°C), các nguyên tử Barium dao động quanh nút mạng tinh thể lập phương tâm khối (BCC) ánh bạc.`;
+            } else if (currentTemp < 1845) {
+                badge.textContent = 'THỂ LỎNG (KIM LOẠI LỎNG)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-amberlab-500/20 text-amberlab-400 border border-amberlab-400/50';
+                desc.textContent = `Ở ${currentTemp}°C (727°C – 1845°C), mạng tinh thể bị phá vỡ; Barium nóng chảy thành kim loại lỏng chuyển động trượt tự do.`;
+            } else {
+                badge.textContent = 'THỂ KHÍ (HƠI BARIUM)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-bagreen-500/20 text-bagreen-300 border border-bagreen-400/50';
+                desc.textContent = `Ở ${currentTemp}°C (≥ 1845°C), Barium sôi và hóa hơi hoàn toàn, các nguyên tử bay tự do khắp buồng chứa.`;
+            }
+        }
+
+        function drawPhaseSimulation() {
+            const w = phaseCanvas.width;
+            const h = phaseCanvas.height;
+            phaseCtx.clearRect(0, 0, w, h);
+
+            const isSolid = currentTemp < 727;
+            const isLiquid = currentTemp >= 727 && currentTemp < 1845;
+            const isGas = currentTemp >= 1845;
+
+            // Vẽ vùng chất lỏng ánh bạc khi nóng chảy
+            if (isLiquid) {
+                const liqGrad = phaseCtx.createLinearGradient(0, h - 115, 0, h);
+                liqGrad.addColorStop(0, 'rgba(203, 213, 225, 0.15)');
+                liqGrad.addColorStop(1, 'rgba(148, 163, 184, 0.42)');
+                phaseCtx.fillStyle = liqGrad;
+                phaseCtx.fillRect(0, h - 110, w, 110);
+            }
+
+            phaseParticles.forEach(p => {
+                if (isSolid) {
+                    const ratio = Math.max(0.1, (currentTemp + 200) / 927);
+                    const vib = 0.4 + ratio * 2.2;
+                    p.x = p.homeX + (Math.random() - 0.5) * vib;
+                    p.y = p.homeY + (Math.random() - 0.5) * vib;
+                } else if (isLiquid) {
+                    const speed = 1.3 + ((currentTemp - 727) / 1118) * 3.0;
+                    p.x += p.vx * speed;
+                    p.y += p.vy * speed;
+
+                    if (p.x < 18 || p.x > w - 18) p.vx *= -1;
+                    if (p.y < h - 105 || p.y > h - 15) p.vy *= -1;
+                    if (p.y < h - 105) p.y = h - 102;
+                } else if (isGas) {
+                    const speed = 4.6;
+                    p.x += p.vx * speed;
+                    p.y += p.vy * speed;
+
+                    if (p.x < 15 || p.x > w - 15) p.vx *= -1;
+                    if (p.y < 15 || p.y > h - 50) p.vy *= -1;
+                }
+
+                // Vẽ nguyên tử Barium ánh bạc kim loại
+                const grad = phaseCtx.createRadialGradient(p.x - 2, p.y - 2, 1, p.x, p.y, 8);
+                grad.addColorStop(0, '#ffffff');
+                grad.addColorStop(0.55, '#cbd5e1');
+                grad.addColorStop(1, '#475569');
+
+                phaseCtx.fillStyle = grad;
+                phaseCtx.beginPath();
+                phaseCtx.arc(p.x, p.y, 7.5, 0, Math.PI * 2);
+                phaseCtx.fill();
+            });
+
+            requestAnimationFrame(drawPhaseSimulation);
+        }
+
+        tempSlider.addEventListener('input', (e) => updateTempUI(e.target.value));
+
+
+        /* =========================================================================
+           3. PHÒNG THÍ NGHIỆM 1: THỬ MÀU NGỌN LỬA ĐÈN BUNSEN (XANH LỤC TÁO)
+           ========================================================================= */
+        const flameCanvas = document.getElementById('flameCanvas');
+        const flameCtx = flameCanvas.getContext('2d');
+        let hasBariumSample = true;
+        let flameParticles = [];
+
+        function resizeFlameCanvas() {
+            const rect = flameCanvas.parentElement.getBoundingClientRect();
+            flameCanvas.width = rect.width;
+            flameCanvas.height = rect.height;
+        }
+
+        function drawFlameLab() {
+            const w = flameCanvas.width;
+            const h = flameCanvas.height;
+            const burnerX = w * 0.5;
+            const burnerTopY = h - 75;
+
+            flameCtx.clearRect(0, 0, w, h);
+
+            // Sinh hạt ngọn lửa liên tục
+            for (let i = 0; i < 4; i++) {
+                flameParticles.push({
+                    x: burnerX + (Math.random() - 0.5) * 18,
+                    y: burnerTopY,
+                    vx: (Math.random() - 0.5) * 1.1,
+                    vy: -(2.4 + Math.random() * 2.6),
+                    life: 1.0,
+                    decay: 0.014 + Math.random() * 0.012,
+                    size: 10 + Math.random() * 14,
+                    isAppleGreen: hasBariumSample && (Math.random() > 0.12)
+                });
+            }
+
+            // Vẽ hào quang xanh lục táo khi có mẫu Barium
+            if (hasBariumSample) {
+                const aura = flameCtx.createRadialGradient(burnerX, burnerTopY - 85, 10, burnerX, burnerTopY - 85, 140);
+                aura.addColorStop(0, 'rgba(74, 222, 128, 0.35)');
+                aura.addColorStop(0.6, 'rgba(34, 197, 94, 0.12)');
+                aura.addColorStop(1, 'rgba(6, 11, 20, 0)');
+                flameCtx.fillStyle = aura;
+                flameCtx.beginPath();
+                flameCtx.arc(burnerX, burnerTopY - 85, 140, 0, Math.PI * 2);
+                flameCtx.fill();
+            }
+
+            // Vẽ các hạt ngọn lửa
+            for (let i = flameParticles.length - 1; i >= 0; i--) {
+                const p = flameParticles[i];
+                p.x += p.vx + Math.sin(p.y * 0.05) * 0.35;
+                p.y += p.vy;
+                p.life -= p.decay;
+                p.size *= 0.985;
+
+                if (p.life <= 0) {
+                    flameParticles.splice(i, 1);
+                    continue;
+                }
+
+                flameCtx.globalAlpha = p.life * 0.85;
+                const grad = flameCtx.createRadialGradient(p.x, p.y, 1, p.x, p.y, p.size);
+                if (p.isAppleGreen && p.y < burnerTopY - 22) {
+                    // Màu xanh lục táo đặc trưng của Barium
+                    grad.addColorStop(0, '#dcfce7');
+                    grad.addColorStop(0.45, '#4ade80');
+                    grad.addColorStop(1, 'rgba(22, 163, 74, 0)');
+                } else {
+                    // Lõi ngọn lửa khí gas xanh lam
+                    grad.addColorStop(0, '#e0f2fe');
+                    grad.addColorStop(0.5, '#38bdf8');
+                    grad.addColorStop(1, 'rgba(2, 132, 199, 0)');
+                }
+                flameCtx.fillStyle = grad;
+                flameCtx.beginPath();
+                flameCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                flameCtx.fill();
+                flameCtx.globalAlpha = 1;
+            }
+
+            // Vẽ thân đèn Bunsen kim loại
+            flameCtx.fillStyle = '#334155';
+            flameCtx.fillRect(burnerX - 14, burnerTopY, 28, 55);
+            flameCtx.fillStyle = '#475569';
+            flameCtx.fillRect(burnerX - 42, burnerTopY + 55, 84, 14);
+
+            // Nếu đang đưa que thử muối BaCl2 vào ngọn lửa
+            if (hasBariumSample) {
+                flameCtx.strokeStyle = '#94a3b8';
+                flameCtx.lineWidth = 3;
+                flameCtx.beginPath();
+                flameCtx.moveTo(w * 0.85, burnerTopY - 30);
+                flameCtx.lineTo(burnerX + 4, burnerTopY - 48);
+                flameCtx.stroke();
+
+                // Đầu que phủ muối trắng phát sáng xanh lục
+                flameCtx.fillStyle = '#dcfce7';
+                flameCtx.beginPath();
+                flameCtx.arc(burnerX + 3, burnerTopY - 48, 5, 0, Math.PI * 2);
+                flameCtx.fill();
+            }
+
+            requestAnimationFrame(drawFlameLab);
+        }
+
+        document.getElementById('toggleFlameSampleBtn').addEventListener('click', () => {
+            hasBariumSample = !hasBariumSample;
+            const statusLabel = document.getElementById('flameStatusLabel');
+            const btnText = document.getElementById('flameBtnText');
+            if (hasBariumSample) {
+                statusLabel.textContent = 'Đang đốt mẫu BaCl₂ (Xanh lục táo)';
+                statusLabel.className = 'text-bagreen-400 font-bold';
+                btnText.textContent = 'Rút que thử muối Ba²⁺';
+            } else {
+                statusLabel.textContent = 'Ngọn lửa đèn Bunsen không mẫu (Xanh lam nhạt)';
+                statusLabel.className = 'text-sky-400 font-bold';
+                btnText.textContent = 'Đưa mẫu muối Ba²⁺ vào lửa';
+            }
+        });
+
+
+        /* =========================================================================
+           4. PHÒNG THÍ NGHIỆM 2: KẾT TỦA TRẮNG BaSO4 & PHẢN ỨNG VỚI NƯỚC
+           ========================================================================= */
+        const chemCanvas = document.getElementById('chemCanvas');
+        const chemCtx = chemCanvas.getContext('2d');
+
+        let chemMode = 'PRECIP'; // 'PRECIP' hoặc 'WATER'
+        let chemTriggered = false;
+        let precipParticles = [];
+        let chemBubbles = [];
+        let baMetalY = 55;
+        let baMetalActive = false;
+        let turbidity = 0; // Độ đục trắng sữa của kết tủa BaSO4
+
+        function resizeChemCanvas() {
+            const rect = chemCanvas.parentElement.getBoundingClientRect();
+            chemCanvas.width = rect.width;
+            chemCanvas.height = rect.height;
+        }
+
+        function switchChemMode(mode) {
+            chemMode = mode;
+            resetChemLab();
+
+            const btnPrecip = document.getElementById('modePrecipBtn');
+            const btnWater = document.getElementById('modeWaterBtn');
+            const eqTitle = document.getElementById('chemEqTitle');
+            const eqFormula = document.getElementById('chemEqFormula');
+            const actionLabel = document.getElementById('runChemActionLabel');
+
+            if (mode === 'PRECIP') {
+                btnPrecip.className = 'px-5 py-2.5 rounded-xl bg-bagreen-500 text-lab-950 font-bold text-xs sm:text-sm transition-all flex items-center gap-2';
+                btnWater.className = 'px-5 py-2.5 rounded-xl bg-lab-800 hover:bg-lab-700 text-silver-200 border border-lab-700 font-bold text-xs sm:text-sm transition-all flex items-center gap-2';
+                eqTitle.textContent = 'PHƯƠNG TRÌNH ION THU GỌN NHẬN BIẾT ION BARIUM / SUNFAT';
+                eqFormula.innerHTML = `<span class="text-bagreen-400">Ba²⁺</span><span class="text-xs text-silver-400">(dd)</span> + <span class="text-amberlab-400">SO₄²⁻</span><span class="text-xs text-silver-400">(dd)</span> <span class="text-silver-300 mx-2">⟶</span> <span class="text-white underline decoration-bagreen-400">BaSO₄↓</span><span class="text-xs text-silver-400">(kết tủa trắng mịn)</span>`;
+                actionLabel.textContent = 'Nhỏ dung dịch H₂SO₄ / Na₂SO₄';
+            } else {
+                btnWater.className = 'px-5 py-2.5 rounded-xl bg-amberlab-400 text-lab-950 font-bold text-xs sm:text-sm transition-all flex items-center gap-2';
+                btnPrecip.className = 'px-5 py-2.5 rounded-xl bg-lab-800 hover:bg-lab-700 text-silver-200 border border-lab-700 font-bold text-xs sm:text-sm transition-all flex items-center gap-2';
+                eqTitle.textContent = 'PHƯƠNG TRÌNH KIM LOẠI BARIUM TÁC DỤNG VỚI NƯỚC Ở NHIỆT ĐỘ THƯỜNG';
+                eqFormula.innerHTML = `<span class="text-silver-200">Ba</span><span class="text-xs text-silver-400">(r)</span> + <span class="text-sky-400">2H₂O</span><span class="text-xs text-silver-400">(l)</span> <span class="text-silver-300 mx-2">⟶</span> <span class="text-bagreen-400">Ba(OH)₂</span><span class="text-xs text-silver-400">(dd)</span> + <span class="text-amberlab-400">H₂↑</span><span class="text-xs text-silver-400">(khí)</span>`;
+                actionLabel.textContent = 'Thả mẫu kim loại Barium vào nước';
+            }
+        }
+
+        function resetChemLab() {
+            chemTriggered = false;
+            precipParticles = [];
+            chemBubbles = [];
+            turbidity = 0;
+            baMetalY = 55;
+            baMetalActive = false;
+
+            const status = document.getElementById('chemStatusText');
+            const env = document.getElementById('chemEnvText');
+            if (chemMode === 'PRECIP') {
+                status.textContent = 'Ống nghiệm chứa dung dịch BaCl₂ trong suốt';
+                status.className = 'text-bagreen-400 font-bold';
+                env.textContent = 'pH = 7.0 (Trung tính)';
+            } else {
+                status.textContent = 'Cốc chứa nước cất H₂O tinh khiết';
+                status.className = 'text-sky-400 font-bold';
+                env.textContent = 'pH = 7.0 (Trung tính)';
+            }
+        }
+
+        function triggerChemAction() {
+            if (chemTriggered) return;
+            chemTriggered = true;
+
+            const w = chemCanvas.width;
+            const h = chemCanvas.height;
+            const tubeX = w / 2;
+            const liquidTop = h * 0.34;
+            const liquidBottom = h * 0.82;
+
+            if (chemMode === 'PRECIP') {
+                document.getElementById('chemStatusText').textContent = 'Xuất hiện kết tủa trắng mịn BaSO₄ lắng dần xuống đáy!';
+                document.getElementById('chemStatusText').className = 'text-white font-bold';
+                document.getElementById('chemEnvText').textContent = 'Không tan trong axit mạnh HCl / HNO₃';
+
+                // Tạo 130 hạt kết tủa trắng BaSO4 lơ lửng và lắng dần
+                for (let i = 0; i < 130; i++) {
+                    precipParticles.push({
+                        x: tubeX + (Math.random() - 0.5) * 130,
+                        y: liquidTop + 10 + Math.random() * 55,
+                        vy: 0.25 + Math.random() * 0.55,
+                        vx: (Math.random() - 0.5) * 0.4,
+                        r: 2 + Math.random() * 2.8,
+                        settled: false
+                    });
+                }
+            } else {
+                baMetalActive = true;
+                baMetalY = 55;
+                document.getElementById('chemStatusText').textContent = 'Barium tan nhanh, sủi bọt khí H₂ mạnh và tạo kiềm Ba(OH)₂!';
+                document.getElementById('chemStatusText').className = 'text-amberlab-400 font-bold';
+                document.getElementById('chemEnvText').textContent = 'pH ≈ 13.2 (Dung dịch bazơ mạnh Ba(OH)₂)';
+            }
+        }
+
+        function drawChemLab() {
+            const w = chemCanvas.width;
+            const h = chemCanvas.height;
+            const cx = w / 2;
+            const vesselW = 160;
+            const vesselTop = h * 0.24;
+            const vesselBottom = h * 0.84;
+            const liquidTop = h * 0.36;
+
+            chemCtx.clearRect(0, 0, w, h);
+
+            // Vẽ chất lỏng bên trong bình thủy tinh
+            if (chemMode === 'PRECIP') {
+                if (chemTriggered && turbidity < 0.75) {
+                    turbidity += 0.008;
+                }
+                const liqGrad = chemCtx.createLinearGradient(0, liquidTop, 0, vesselBottom);
+                liqGrad.addColorStop(0, `rgba(226, 232, 240, ${0.14 + turbidity * 0.45})`);
+                liqGrad.addColorStop(1, `rgba(255, 255, 255, ${0.22 + turbidity * 0.65})`);
+                chemCtx.fillStyle = liqGrad;
+            } else {
+                // Dung dịch Ba(OH)2 tạo ánh xanh lục kiềm nhẹ
+                const alphaGreen = chemTriggered ? 0.35 : 0.16;
+                const liqGrad = chemCtx.createLinearGradient(0, liquidTop, 0, vesselBottom);
+                liqGrad.addColorStop(0, `rgba(56, 189, 248, 0.22)`);
+                liqGrad.addColorStop(1, `rgba(74, 222, 128, ${alphaGreen})`);
+                chemCtx.fillStyle = liqGrad;
+            }
+            chemCtx.fillRect(cx - vesselW / 2, liquidTop, vesselW, vesselBottom - liquidTop);
+
+            // Vẽ thành bình thủy tinh phòng thí nghiệm
+            chemCtx.strokeStyle = 'rgba(203, 213, 225, 0.55)';
+            chemCtx.lineWidth = 2.5;
+            chemCtx.beginPath();
+            chemCtx.moveTo(cx - vesselW / 2, vesselTop);
+            chemCtx.lineTo(cx - vesselW / 2, vesselBottom);
+            chemCtx.lineTo(cx + vesselW / 2, vesselBottom);
+            chemCtx.lineTo(cx + vesselW / 2, vesselTop);
+            chemCtx.stroke();
+
+            // Chế độ 1: Hạt kết tủa trắng BaSO4 lắng xuống đáy
+            if (chemMode === 'PRECIP') {
+                precipParticles.forEach(p => {
+                    if (!p.settled) {
+                        p.y += p.vy;
+                        p.x += p.vx;
+                        if (p.x < cx - vesselW / 2 + 6 || p.x > cx + vesselW / 2 - 6) p.vx *= -1;
+                        if (p.y >= vesselBottom - 6 - Math.random() * 14) {
+                            p.settled = true;
+                        }
+                    }
+                    chemCtx.fillStyle = 'rgba(255, 255, 255, 0.92)';
+                    chemCtx.beginPath();
+                    chemCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    chemCtx.fill();
+                });
+            }
+
+            // Chế độ 2: Mẫu kim loại Barium tác dụng với nước sủi bọt khí Hydro
+            if (chemMode === 'WATER' && baMetalActive) {
+                if (baMetalY < vesselBottom - 16) {
+                    baMetalY += 4.2;
+                } else {
+                    // Kim loại Ba nặng hơn nước (3.51 g/cm3) chìm xuống đáy và sủi bọt H2 mạnh
+                    if (Math.random() > 0.25) {
+                        chemBubbles.push({
+                            x: cx + (Math.random() - 0.5) * 30,
+                            y: vesselBottom - 18,
+                            vy: -(2.0 + Math.random() * 2.5),
+                            r: 2 + Math.random() * 3.5
+                        });
+                    }
+                }
+
+                // Vẽ viên kim loại Ba ánh bạc ở đáy
+                chemCtx.fillStyle = '#e2e8f0';
+                chemCtx.beginPath();
+                chemCtx.arc(cx, baMetalY, 10, 0, Math.PI * 2);
+                chemCtx.fill();
+                chemCtx.strokeStyle = '#4ade80';
+                chemCtx.lineWidth = 2;
+                chemCtx.stroke();
+            }
+
+            // Vẽ bọt khí H2 bay lên
+            for (let i = chemBubbles.length - 1; i >= 0; i--) {
+                const b = chemBubbles[i];
+                b.y += b.vy;
+                b.x += Math.sin(b.y * 0.12) * 0.7;
+                if (b.y < liquidTop) {
+                    chemBubbles.splice(i, 1);
+                    continue;
+                }
+                chemCtx.strokeStyle = 'rgba(255, 255, 255, 0.85)';
+                chemCtx.lineWidth = 1.3;
+                chemCtx.beginPath();
+                chemCtx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+                chemCtx.stroke();
+            }
+
+            requestAnimationFrame(drawChemLab);
+        }
+
+        document.getElementById('runChemActionBtn').addEventListener('click', triggerChemAction);
+        document.getElementById('resetChemBtn').addEventListener('click', resetChemLab);
+
+
+        /* =========================================================================
+           KHỞI CHẠY TẤT CẢ MÔ HÌNH NGAY KHI TẢI TRANG
+           ========================================================================= */
+        window.addEventListener('resize', () => {
+            resizeAtomCanvas();
+            initPhaseParticles();
+            resizeFlameCanvas();
+            resizeChemCanvas();
+        });
+
+        window.onload = function () {
+            resizeAtomCanvas();
+            drawAtom();
+
+            initPhaseParticles();
+            updateTempUI(25);
+            drawPhaseSimulation();
+
+            resizeFlameCanvas();
+            drawFlameLab();
+
+            resizeChemCanvas();
+            drawChemLab();
+        };
+    </script>
+</body>
+</html>
